@@ -5,7 +5,7 @@
 *Steps Completed*
 - Developed the industrial_street environment in Webots (R2025a).
 - The controller will be written using Python 3 and OpenCV for vision tasks.
-- Environment components: 11x8 m arena, 8 m white line on a dark background, red panel (time to slow down), blue panel (time to stop), factory hall, warehouse, containers, pipe rack, barrels, finishing barrier.
+- Environment components: 11x8 m arena, 8 m white line on a dark background, blue panel (time to slow down), red panel (time to stop), factory hall, warehouse, containers, pipe rack, barrels, finishing barrier.
 - Robot used: e-puck with a 128x128 camera.
 
 *Reason for Gray Environment*
