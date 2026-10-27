@@ -16,4 +16,4 @@
 
 *Future Work*
 - Write a controller to read camera images and follow the white line.
-- Detect red (slow down) and blue (stop) using HSV thresholding.
+- Detect blue (slow down) and red (stop) using HSV thresholding.
