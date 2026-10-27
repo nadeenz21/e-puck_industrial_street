@@ -7,7 +7,7 @@ WorldInfo {
 }
 Viewpoint {
   orientation -0.5773502691896258 0.5773502691896258 0.5773502691896258 2.0944
-  position 6.566445844276578e-16 1.86003887815746e-15 16.753740797129144
+  position -1.8744300135292127e-05 -1.874435313861012e-05 10.124763137556556
 }
 Background {
   skyColor [
@@ -453,16 +453,14 @@ Solid {
   }
 }
 E-puck {
-  hidden position_0_0 3.0956064525391856e-08
-  hidden position_0_1 3.095608497120016e-08
-  hidden translation_1 0 0.026 0.02
-  hidden rotation_1 0 1 0 2.9802322387695313e-08
-  hidden translation_2 0 -0.026 0.02
-  hidden rotation_2 0 1 0 2.9802322387695313e-08
-  translation -4.00000000091752 1.7689526923076104e-11 -6.396229074997171e-05
-  rotation 1.4913491544642301e-05 0.999999999888758 -2.676328169180453e-07 0.00016382425846703062
-  controller "<none>"
+  hidden position_0_0 312.3934103635043
+  hidden position_0_1 312.39341036311635
+  hidden rotation_1 0 -1 0 1.7658549954750222
+  hidden rotation_2 0 -1 0 1.7658549958629786
+  translation -3.9 0 0
+  controller "camera"
   camera_fieldOfView 1.2
   camera_width 128
   camera_height 128
+  camera_noise 0.05
 }
