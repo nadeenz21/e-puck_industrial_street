@@ -1,4 +1,4 @@
-# Calibration Log: Curved Line World
+# Calibration Log: Curved Line World.
 
 Every design choice of the e-puck controller (`curved_line`), in the order the data flows through the program: image filter, line ROI, line threshold, panel ROI, panel colors, steering gain, slow-down and stop timing.
 
