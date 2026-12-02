@@ -158,12 +158,12 @@ All videos play in the README in the section shown below. The original-quality v
 
 | Video | What it shows | Plays in | Original quality |
 |---|---|---|---|
-| `curved_robot_world.mp4` | Whole run in the Webots world | [Demo: whole run](#demo-whole-run) | [Google Drive](PASTE_LINK_HERE) |
-| `camera_view_small.mp4` | Camera view with offset, speed and state | [Camera view](#camera-view) | [Google Drive](PASTE_LINK_HERE) |
-| `raw_vs_bilateral_small.mp4` | Camera view without and with the bilateral filter | [Image filter](#image-filter-with-and-without-bilateral) | [Google Drive](PASTE_LINK_HERE) |
-| `mask_raw_vs_bilateral_small.mp4` | Line mask without and with the bilateral filter | [Image filter](#image-filter-with-and-without-bilateral) | [Google Drive](PASTE_LINK_HERE) |
-| `blue_mask_small.mp4` | Blue panel mask during the approach | [Panel masks](#panel-masks) | [Google Drive](PASTE_LINK_HERE) |
-| `red_mask_small.mp4` | Red panel mask during the approach | [Panel masks](#panel-masks) | [Google Drive](PASTE_LINK_HERE) |
+| `curved_robot_world.mp4` | Whole run in the Webots world | [Demo: whole run](#demo-whole-run) | [Google Drive](https://drive.google.com/file/d/1tMfeoW8Y4zWsJ7rbFjLkwHhAuyFpz31C/view?usp=sharing) |
+| `camera_view_small.mp4` | Camera view with offset, speed and state | [Camera view](#camera-view) | [Google Drive](https://drive.google.com/file/d/10jpVU_TIq2ZYMullWqMozbdxD0OpjnM0/view?usp=drive_link) |
+| `raw_vs_bilateral_small.mp4` | Camera view without and with the bilateral filter | [Image filter](#image-filter-with-and-without-bilateral) | [Google Drive](https://drive.google.com/file/d/199SD33IyitWXje7s4WAGch4lvCTrZDmD/view?usp=sharing) |
+| `mask_raw_vs_bilateral_small.mp4` | Line mask without and with the bilateral filter | [Image filter](#image-filter-with-and-without-bilateral) | [Google Drive]([https://drive.google.com/file/d/1srp6a1HyPArM4azdM4Qbw4VUyF73r_En/view?usp=drive_link] |
+| `blue_mask_small.mp4` | Blue panel mask during the approach | [Panel masks](#panel-masks) | [Google Drive]([PASTE_LINK_HERE](https://drive.google.com/file/d/1yBjnkmRmgZqZe2qIW4czv_YvFrcG6XMh/view?usp=sharing)) |
+| `red_mask_small.mp4` | Red panel mask during the approach | [Panel masks](#panel-masks) | [Google Drive]([PASTE_LINK_HERE](https://drive.google.com/file/d/1tvhdpv8ul6XSpuYue8w-zlYY1o0I9gat/view?usp=sharing)) |
 | `light_0_5.mp4` | Light factor 0.5, the failed case | [Tests](#tests) | [Google Drive](PASTE_LINK_HERE) |
 
 ## References
