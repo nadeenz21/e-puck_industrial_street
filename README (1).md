@@ -33,7 +33,8 @@ An e-puck robot in [Webots](https://cyberbotics.com/) follows a white line in an
 The whole Webots world while the robot follows the line, slows down at the blue panel and stops at the red panel.
 
 <!-- >>> UPLOAD HERE: drag the file curved_robot_world.mp4 into this line (edit mode), wait for the link, then delete this comment <<< -->
-<!-- Optional original quality: [Original quality video (Google Drive)](PASTE_LINK_HERE) -->
+
+https://github.com/user-attachments/assets/22600675-28f7-4302-906c-263390e0a8a3
 
 ## How it works
 
