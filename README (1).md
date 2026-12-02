@@ -137,8 +137,11 @@ Three tests were run on the final code: a **light** test (different light levels
 
 **Light factor 0.5 (the failed case).** The Blue Mask and Red Mask windows stay black and the console only prints `turn_left` / `turn_right`: the line mask is empty (the line pixels fall under gray 165), so the robot only rotates in place near the start, and the panel masks are empty too (the panel pixels fall under V 150), so there is no slow-down and no stop.
 
-<!-- >>> UPLOAD HERE: drag the file light_0_5.mp4 into this line (edit mode), wait for the link, then delete this comment <<< -->
-<!-- Optional original quality: [Original quality video (Google Drive)](PASTE_LINK_HERE) -->
+
+
+https://github.com/user-attachments/assets/071532e6-921d-49ef-a111-dbc5fb97bc30
+
+
 
 Results in short: the light test passes from 0.55 to 3.0 and fails at 0.5 (the line and panel masks are empty, so the robot only rotates in place); the shadow test passes at 0.4, 0.2 and 0.0; the speed test passes at 2.0, 4.5 and 6.28 rad/s. The baseline is light 1.0 with `BASE_SPEED` / `SLOW_SPEED` = 5.0 / 3.0 in both tables.
 
@@ -164,7 +167,7 @@ All videos play in the README in the section shown below. The original-quality v
 | `mask_raw_vs_bilateral_small.mp4` | Line mask without and with the bilateral filter | [Image filter](#image-filter-with-and-without-bilateral) | [Google Drive]([https://drive.google.com/file/d/1srp6a1HyPArM4azdM4Qbw4VUyF73r_En/view?usp=drive_link] |
 | `blue_mask_small.mp4` | Blue panel mask during the approach | [Panel masks](#panel-masks) | [Google Drive]([PASTE_LINK_HERE](https://drive.google.com/file/d/1yBjnkmRmgZqZe2qIW4czv_YvFrcG6XMh/view?usp=sharing)) |
 | `red_mask_small.mp4` | Red panel mask during the approach | [Panel masks](#panel-masks) | [Google Drive]([PASTE_LINK_HERE](https://drive.google.com/file/d/1tvhdpv8ul6XSpuYue8w-zlYY1o0I9gat/view?usp=sharing)) |
-| `light_0_5.mp4` | Light factor 0.5, the failed case | [Tests](#tests) | [Google Drive](PASTE_LINK_HERE) |
+| `light_0_5.mp4` | Light factor 0.5, the failed case | [Tests](#tests) | [Google Drive](https://drive.google.com/file/d/1qB6iybhp2sYexOgxUOOcJ_WoK4QeyKZv/view?usp=sharing)) |
 
 ## References
 
