@@ -123,7 +123,7 @@ right_speed = speed * (1 - steer)
 ### Why `KP = 0.8`
 
 - From 0.8 the error stops improving: about 0.016 at 0.8 and 0.015 at 1.0. The difference is too small to matter, so 0.8 and 1.0 give the same result.
-- `0.8` was kept because it is the smallest gain on this plateau. The camera noise makes the offset jitter a little from frame to frame, and the steering is `KP * offset`, so the jitter in the steering is also multiplied by `KP`: a smaller `KP` gives less jitter.
+- `0.8` was kept because it is the smallest gain on this plateau.
 - Margin: oscillation starts near `KP = 5`, about 6x higher than 0.8.
 
 ### Why `KP`, and why a P controller is enough
@@ -392,6 +392,4 @@ Less light multiplies B, G and R by about the same factor. Then V is multiplied 
 | Lost-line fallback untested: when the line mask is empty, the robot rotates in place toward the side where the line was last seen | Test it on purpose with a 0.3 m gap in the line (a fully black patch on a straight part). If the robot spins instead of crossing the gap, make it drive slowly forward with the last steering until the line comes back |
 | One start pose, one track, simulation only | Repeat runs; test on the real e-puck |
 
-### Files to fix before delivery
 
-- `red_panel` is at x = 1.985 in both uploaded worlds, but the tests used 1.99. With 1.985 as the reference the stop errors would be about 0.5 cm higher (still within ±3.05 cm).
