@@ -1,26 +1,3 @@
-<!-- START OF UPLOAD INSTRUCTIONS: delete everything from here to END OF UPLOAD INSTRUCTIONS when all videos are uploaded -->
-> ## HOW TO UPLOAD THE VIDEOS (temporary, delete this block when you finish)
->
-> Each video goes in the section that explains it. In the README source, find the line `>>> UPLOAD HERE: drag the file ... <<<` and upload that video there.
->
-> **On a computer**
-> 1. Open this README on GitHub and click the pencil icon (Edit).
-> 2. Find the line `>>> UPLOAD HERE: drag the file NAME.mp4 ... <<<` and click on the empty line under it.
-> 3. Drag the video `NAME.mp4` from your computer into the text box.
-> 4. Wait until a link like `https://github.com/user-attachments/assets/...` appears.
-> 5. Delete the `>>> UPLOAD HERE` comment line. Keep a blank line above and below the new link.
-> 6. Repeat for every video, check the **Preview** tab, then click **Commit changes**.
->
-> **On a phone**
-> 1. In the repo, open **Issues > New issue** and tap the attach icon to choose the video. Do not submit the issue.
-> 2. Copy the `https://github.com/user-attachments/assets/...` link that appears.
-> 3. Edit this README, paste the link on its own line (blank line above and below) under the right `>>> UPLOAD HERE` line, delete that line, and commit.
->
-> **Rules**
-> - Each video must be under 10 MB. Bigger videos: upload the original to Google Drive (Anyone with the link) and replace `PASTE_LINK_HERE` in the **Videos** table at the end of this file.
-> - The files to upload: `curved_robot_world.mp4`, `camera_view_small.mp4`, `raw_vs_bilateral_small.mp4`, `mask_raw_vs_bilateral_small.mp4`, `blue_mask_small.mp4`, `red_mask_small.mp4`, `light_0_5.mp4`.
-> - Also upload `curved_camera_view.gif` to the `media/` folder (it is shown at the top of this README).
-<!-- END OF UPLOAD INSTRUCTIONS -->
 
 # e-puck Industrial Street
 
@@ -38,7 +15,7 @@ https://github.com/user-attachments/assets/22600675-28f7-4302-906c-263390e0a8a3
 
 ## How it works
 
-![Controller flow](docs/images/controller_flow.png)
+<img width="1500" height="740" alt="flow chart" src="https://github.com/user-attachments/assets/ec9b7f18-f482-4219-a48c-541cf6c3177e" />
 
 *Left:* a 128x128 camera frame. The green box is the line ROI, the cyan box is the panels ROI, the yellow boxes are the detected panels, the blue line is the robot heading (ROI center) and the pink dot is the line centroid (`cx`). The robot turns until the dot reaches the blue line (offset = 0): offset > 0 means the line is to the right (turn right), offset < 0 means it is to the left (turn left).
 *Right:* the flow chart of the controller (one iteration per Webots time step, `KP = 0.8`).
@@ -55,8 +32,11 @@ One iteration per Webots time step:
 
 What the robot camera sees while it drives, with the line offset, the speed and the state drawn on the image. Watch the pink dot move toward the blue line as the robot steers.
 
-<!-- >>> UPLOAD HERE: drag the file camera_view_small.mp4 into this line (edit mode), wait for the link, then delete this comment <<< -->
-<!-- Optional original quality: [Original quality video (Google Drive)](PASTE_LINK_HERE) -->
+
+
+https://github.com/user-attachments/assets/b3f274fa-3712-42e2-824f-a75f9d926ba5
+
+
 
 ### Image filter: with and without bilateral
 
@@ -64,13 +44,19 @@ The decisions depend on the panel height in pixels, so the panel edges must stay
 
 Camera view without and with the filter:
 
-<!-- >>> UPLOAD HERE: drag the file raw_vs_bilateral_small.mp4 into this line (edit mode), wait for the link, then delete this comment <<< -->
-<!-- Optional original quality: [Original quality video (Google Drive)](PASTE_LINK_HERE) -->
+
+
+https://github.com/user-attachments/assets/ccd52d35-30a5-424c-b62f-0c3279fe1b11
+
+
 
 Line mask without and with the filter:
 
-<!-- >>> UPLOAD HERE: drag the file mask_raw_vs_bilateral_small.mp4 into this line (edit mode), wait for the link, then delete this comment <<< -->
-<!-- Optional original quality: [Original quality video (Google Drive)](PASTE_LINK_HERE) -->
+
+
+https://github.com/user-attachments/assets/29e3047d-b55a-4be5-9ff7-7a94df30614b
+
+
 
 ### Panel masks
 
@@ -78,13 +64,23 @@ The white blob is the panel. It grows as the robot gets closer. When its height 
 
 **Blue mask** (32 px starts the slow-down timer):
 
-<!-- >>> UPLOAD HERE: drag the file blue_mask_small.mp4 into this line (edit mode), wait for the link, then delete this comment <<< -->
-<!-- Optional original quality: [Original quality video (Google Drive)](PASTE_LINK_HERE) -->
+
+
+https://github.com/user-attachments/assets/1592b367-a5de-4de7-99e6-5a43b903fc89
+
+
+
+
 
 **Red mask** (41 px starts the stop timer):
 
-<!-- >>> UPLOAD HERE: drag the file red_mask_small.mp4 into this line (edit mode), wait for the link, then delete this comment <<< -->
-<!-- Optional original quality: [Original quality video (Google Drive)](PASTE_LINK_HERE) -->
+
+https://github.com/user-attachments/assets/7478ca84-2b1f-4499-892d-6052c6bdb7d6
+
+
+
+
+
 
 ## Repository layout
 
@@ -105,14 +101,14 @@ e-puck_industrial_street/
 ├── epuck_frames_straight_line/      # saved camera frames, straight world
 ├── docs/
 │   ├── light_shadow_speed_test_report.pdf
-│   └── images/                      # flow chart, figures
+│   └── images/                      # flow chart
 └── media/
-    └── curved_camera_view.gif       # animated camera view at the top of this README
+    └── curved_camera_view.MP4 and other videos      
 ```
 
 ## Run it
 
-**Requirements:** Webots R2025a, Python with `opencv-python` (not the headless build) and `numpy`.
+**Requirements:** Webots R2025a, Python with `opencv-python` and `numpy`.
 
 1. Clone the repository.
 2. In Webots: **File > Open World** and choose `environment/industrial_street-curved_line.wbt`.
@@ -121,7 +117,7 @@ e-puck_industrial_street/
 
 ## Calibrated parameters
 
-Every value is explained in the [calibration log](controller/log_curvedline.md).
+Every value is explained in the main log.md file
 
 | Parameter | Value |
 |---|---|
@@ -156,13 +152,6 @@ The results, tables, charts and the explanation of the tolerance are not in this
 - **Lost line.** If the line is lost (`offset = None`), the robot rotates in place toward the side where the line was last seen. This fallback was not tested.
 - Everything was tested in simulation only, on one track.
 
-## Documentation
-
-- [Main log (whole project, dated)](main_log.md)
-- [Test report (light, shadow, speed)](docs/light_shadow_speed_test_report.pdf)
-- [Calibration log (curved line)](controller/log_curvedline.md)
-- [Calibration log (straight line)](controller/log.md)
-
 ## Videos
 
 All videos play in the README in the section shown below. The original-quality versions are on Google Drive.
@@ -184,15 +173,3 @@ All videos play in the README in the section shown below. The original-quality v
 - [michaelbarrett/object-detector](https://github.com/michaelbarrett/object-detector) (GitHub)
 - [OpenCV-Python tutorials](https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html)
 
-## License
-
-Add a license (for example MIT) or state that all rights are reserved.
-
-<!-- In the Videos table: replace every PASTE_LINK_HERE with the Google Drive link of that video, or delete the 'Original quality' column if you do not use Drive.
--->
-
-<!-- CHECK before publishing:
-1. red_panel is at x = 1.985 in both uploaded worlds, but the tests used x = 1.99 (read from the scene tree). Save the worlds with 1.99.
-2. The test report baseline now uses 5.0 / 3.0 like this README (light 1.0 = baseline). The controller file (curved_controller.py) uses 5 / 3, which matches.
-3. Add the media files, the flow chart image and the three shadow worlds to the repository.
-4. The flow chart image says docs/calibration_log_curved.md, but the README links controller/log_curvedline.md. Use one name. -->
